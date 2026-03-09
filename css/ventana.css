@@ -1,0 +1,166 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: monospace;
+}
+body {
+  background-color: #e2d5f183;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Obligamos al body a medir todo el alto de la pantalla */
+  margin: 0;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #140919;
+  color: white;
+  padding: 15px;
+}
+
+.encabezado {
+  display: flex;
+  align-items: center;
+  flex-direction: row; /* logo y título en la misma fila */
+  gap: 15px;
+}
+
+.logo {
+  width: 70px;
+  flex-shrink: 0; /* que el logo no se encoja */
+}
+
+nav {
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #23162e;
+  padding: 0.5rem;
+  width: 100%;
+}
+
+.menu-horizontal {
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+}
+
+.menu-horizontal li a {
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.menu-horizontal li:hover {
+  background-color: #2e2b4d;
+  border-radius: 10px;
+}
+
+.menu-vertical {
+  position: absolute;
+  display: none;
+  list-style: none;
+  width: 200px;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.menu-horizontal li:hover .menu-vertical {
+  display: block;
+  animation: fadeIn 0.3s ease-in-out; /* Animación al aparecer */
+}
+
+.menu-vertical li a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 15px 15px 15px 20px;
+  transition:
+    background 0.3s,
+    padding-left 0.3s;
+}
+
+.menu-vertical li a:hover {
+  background-color: #423c73;
+  border-radius: 10px;
+  padding-left: 30px; /* efecto de desplazamiento */
+}
+
+/* Animación de aparición */
+/* from "desde" y to "hasta"  son palabras reservadas de keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0; /* Comienza invisible */
+    transform: translateY(-10px); /* Desplazado hacia arriba */
+  }
+  to {
+    opacity: 1; /* Termina visible */
+    transform: translateY(0); /* Vuelve a su posición normal */
+  }
+}
+main {
+  flex: 1; /* Esto hace que el main crezca y empuje al footer */
+  display: flex; /* Para centrar la caja blanca de .info */
+  align-items: center;
+}
+
+.info {
+  margin: 20px auto;
+  padding: 50px;
+  max-width: 900px;
+  background: white;
+  justify-content: center;
+  text-align: center;
+  padding: 50px 50px;
+}
+
+.info p {
+  text-align: justify;
+  padding: 2px;
+}
+
+.info img {
+  width: 180px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+.ejer {
+  margin: 20px auto;
+  padding: 50px;
+  max-width: 900px;
+  background: white;
+  justify-content: center;
+  text-align: center;
+  padding: 50px 50px;
+}
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #140919;
+  color: white;
+}
+
+/* DISEÑO RESPONSIVO */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column; /* se apila */
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu-horizontal {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .menu-horizontal li a {
+    text-align: center;
+    width: 100%;
+  }
+}

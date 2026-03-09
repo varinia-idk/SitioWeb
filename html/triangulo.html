@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/ventana.css" />
+    <link rel="stylesheet" href="../css/ejercicios.css">
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <div class="encabezado">
+        <img src="../img/logo.png" alt="Logo Instituto" class="logo" />
+        <h1>INTJEM - DPW-207</h1>
+      </div>
+    </header>
+    <nav>
+      <ul class="menu-horizontal">
+        <li><a href="inicio.html">Inicio</a></li>
+        <li>
+          <a href="#">1° Bimestre</a>
+          <ul class="menu-vertical">
+            <li><a href="click.html">Ejer. Click</a></li>
+            <li><a href="mous.html">Ejer. Mouseover </a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#">2° Bimestre</a>
+          <ul class="menu-vertical">
+            <li><a href="multi.html">Ejer. Multiplicación</a></li>
+            <li><a href="triangulo.html">Ejer. Area de un Triángulo</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#">3° Bimestre</a>
+          <ul class="menu-vertical">
+            <li><a href="parimpar.html">Ejer. Par o Impar</a></li>
+            <li><a href="dia.html">Ejer. Día de la semana</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#">4° Bimestre</a>
+          <ul class="menu-vertical">
+            <li><a href="fibonacci.html">Ejer. Fibonacci</a></li>
+            <li><a href="cadena.html">Ejer. Invertir Cadena</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <main>
+      <section class="ejer">
+             <div class="titulo">ÁREA DEL TRIÁNGULO</div>
+            <div class="cuerpo">
+                Fórmula: área = (base × altura) / 2
+            </div>
+            <input type="number" id="base" placeholder="Base" step="0.1">
+            <input type="number" id="altura" placeholder="Altura" step="0.1">
+            <div class="boton">
+                <button onclick="calcularArea()">Calcular Área</button>
+            </div>
+            <div id="resultadoArea" class="resultado"></div>
+      </section>
+    </main>
+    <footer>
+      <p>© 2026 - Proyecto Rin.rin</p>
+    </footer>
+  </body>
+  <script src="../js/ejercicios.js"></script>
+</html>

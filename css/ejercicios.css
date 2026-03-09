@@ -1,0 +1,75 @@
+
+        .titulo {
+            font-size: 1rem;
+            font-weight: bold;
+            color: #3A2F70;
+            margin-bottom: 10px;
+        }
+
+        .cuerpo {
+            text-align: justify;
+            margin-bottom: 15px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        input {
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+            margin: 5px 0;
+            width: 100%;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #3A2F70;
+        }
+
+        .boton button {
+            background: #3A2F70;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            width: 100%;
+            font-weight: 500;
+        }
+
+        .boton button:hover {
+            background: #775780;
+        }
+
+        .resultado {
+            margin-top: 15px;
+            padding: 12px;
+            background: #f0f0f0;
+            border-radius: 5px;
+            /* border-left: 3px solid #667eea; */
+            display: none;
+            font-size: 0.9rem;
+        }
+
+        .texto-hover {
+            padding: 15px;
+            background: #f9f9f9;
+            border-radius: 5px;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .texto-hover:hover {
+            color: white;
+        }
+
+        code {
+            background: #f0f0f0;
+            padding: 3px 8px;
+            border-radius: 4px;
+            color: #667eea;
+            font-family: 'Courier New', monospace;
+            font-size: 0.85rem;
+        }
